@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Delishki</title>
+<meta name="description" content="How Delishki handles account, planning, AI chat and support data, and how to request deletion.">
+<link rel="icon" href="/delishki/icon.png">
+<link rel="stylesheet" href="/delishki/style.css">
+</head>
+<body>
+<header><a class="brand" href="/delishki"><img src="/delishki/icon.png" alt="">Delishki</a>
+<nav><a href="/delishki#support">Support</a><a href="/delishki/privacy">Privacy Policy</a></nav></header>
+<main><article>
+<small>Delishki &nbsp; / &nbsp; December 26, 2026</small>
+<h1>Privacy Policy</h1>
+<p>I’m Grigorii Barabanov, the developer of Delishki. This policy explains what happens to your information when you use the planner, ask Deli for help or contact support.</p>
+<h2>Account and sign-in</h2>
+<p>Supabase handles authentication and stores your account ID, email, linked sign-in methods and session records. When you sign in with Google or Apple, the provider shares an identifier, email and, when available, your name. Google may also provide a profile photo URL. Delishki uses these details to identify your account, show your profile and sync your planner. Your device may fetch and cache the photo.</p>
+<h2>Your planner and device</h2>
+<p>Delishki stores tasks, notes, dates, priorities, categories, recurring schedules, completion activity and sync records in Supabase to keep your devices in sync and calculate statistics. Your device keeps local tasks, pending edits, sync information, chat history, session information and preferences. Signing out or removing the app does not delete your server account.</p>
+<h2>AI chat and scheduling</h2>
+<p>When you chat with Deli or use AI scheduling, a Supabase function sends the request, relevant chat history, language, time zone and planning context to OpenAI. Deli can use tools to read and change tasks. Tool results sent to OpenAI can include task details, availability, activity statistics and, for profile lookups, linked providers, names, email addresses and whether a photo exists.</p>
+<p>Delishki requests that OpenAI disable response storage (<code>store: false</code>). Separate safety logs may still be retained under <a href="https://developers.openai.com/api/docs/guides/your-data/">OpenAI’s API data controls</a>. Supabase keeps request identifiers, input hashes and results, which can include replies and task details, to limit usage and handle retries.</p>
+<p>To stop sharing new requests with OpenAI, stop using chat and AI scheduling. You can keep managing tasks manually. To withdraw consent or ask about previously shared data, contact me below.</p>
+<h2>Support and diagnostics</h2>
+<p>When you submit the support form, Resend delivers your message, reply email, request ID and signed-in account ID, if available, to my support mailbox. To help diagnose issues, the form includes app version and build, device, operating system, locale, time zone, the screen you contacted me from and any supplied sign-in error details, including provider, error code, domain and time.</p>
+<p>To limit spam, the server uses salted hashes of your email and account ID or IP address. These counters expire after two days and are cleared on subsequent requests. Vercel hosts these public pages and processes network requests, including IP addresses, to serve them.</p>
+<h2>Retention and deletion</h2>
+<p>Account records, synced planner data and chat retry records can remain while your account exists. To delete your account, use Delete Account in your profile where available, or email me from your linked address. Apple-linked accounts may require fresh authorization to revoke access.</p>
+<p>Successful in-app deletion removes your account, sessions, tasks, activity and chat request records from the active database. It clears that account’s local planner data, chat and cached profile on the device completing deletion. Remove local copies on other devices separately. Device-wide preferences such as language can remain. A hash of a random deletion receipt remains so the app can check whether deletion succeeded.</p>
+<p>Support correspondence stays separate from your account and may remain in the mailbox and delivery records. Ask me to delete it separately. Provider logs and backups expire on their own schedules and may outlast account deletion.</p>
+<h2>Contact</h2>
+<p>For privacy questions, access, corrections or deletion requests, email <a href="mailto:grishbar3@gmail.com">grishbar3@gmail.com</a>. Please leave passwords and sign-in codes out of your message.</p>
+</article></main>
+<footer><a href="/delishki">← Back to Delishki</a><a href="/delishki#support">Support</a></footer>
+</body>
+</html>
