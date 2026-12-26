@@ -42,3 +42,8 @@ h1 {font-size:clamp(49px,13.6vw,80px)}
 #support img {width:115px}
 header,nav {flex-wrap:wrap}
 }
+
+nav[aria-label] a[lang] {padding:10px 0}
+nav a[aria-current="page"] {color:#914457;text-decoration:underline}
+html[lang="ru"] article h1 {font-size:clamp(24px,7.6vw,58px);line-height:1.12}
+html[lang="ru"] article {overflow-wrap:anywhere;hyphens:auto}
